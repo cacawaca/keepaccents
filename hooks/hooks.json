@@ -1,0 +1,13 @@
+{
+  "description": "Tells Claude which words it is about to write without their accents",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/keepaccents.js\" hook", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

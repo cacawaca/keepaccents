@@ -1,0 +1,14 @@
+{
+  "name": "keepaccents",
+  "description": "Keeps ä, é, ñ and ş in text written by AI agents",
+  "owner": {
+    "name": "cacawaca"
+  },
+  "plugins": [
+    {
+      "name": "keepaccents",
+      "source": "./",
+      "description": "Tells Claude which words it is about to write without their accents"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "keepaccents",
+  "version": "0.1.0",
+  "description": "Finds words that AI assistants wrote without their accents (fur or fuer for für, configuracion for configuración) and accents that an edit removed. CLI, pre-commit check and Claude Code hook.",
+  "type": "module",
+  "bin": {
+    "keepaccents": "bin/keepaccents.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "hooks",
+    ".claude-plugin",
+    "NOTICE",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "accents",
+    "diacritics",
+    "umlaut",
+    "spelling",
+    "claude-code",
+    "claude-code-hook",
+    "ai-agents",
+    "pre-commit",
+    "linter",
+    "i18n"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/keepaccents.git"
+  }
+}

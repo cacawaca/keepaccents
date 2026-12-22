@@ -1,0 +1,6 @@
+- id: keepaccents
+  name: keepaccents
+  description: Words that lost their accents in the staged changes
+  entry: keepaccents diff --staged
+  language: node
+  pass_filenames: false
