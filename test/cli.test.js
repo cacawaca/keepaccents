@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const bin = fileURLToPath(new URL('../bin/keepaccents.js', import.meta.url));
+const bin = fileURLToPath(new URL('../cli/keepaccents.js', import.meta.url));
 const folder = mkdtempSync(join(tmpdir(), 'keepaccents-'));
 process.on('exit', () => rmSync(folder, { recursive: true, force: true }));
 const run = (args, input) => { const { status, stdout, stderr } = spawnSync(process.execPath, [bin, ...args], { cwd: folder, encoding: 'utf8', input }); return { status, stdout, stderr }; };

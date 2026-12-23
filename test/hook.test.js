@@ -59,7 +59,7 @@ test('MultiEdit, NotebookEdit, replace_all, text that is not in the file', () =>
 });
 
 test('settings file and the real process', () => {
-  const hook = (input, args = []) => spawnSync(process.execPath, [new URL('../bin/keepaccents.js', import.meta.url).pathname.replace(/^\/(?=[A-Z]:)/i, ''), 'hook', ...args], { input, encoding: 'utf8' });
+  const hook = (input, args = []) => spawnSync(process.execPath, [new URL('../cli/keepaccents.js', import.meta.url).pathname.replace(/^\/(?=[A-Z]:)/i, ''), 'hook', ...args], { input, encoding: 'utf8' });
   const input = JSON.stringify({ tool_name: 'Edit', tool_input: { file_path: file, old_string: 'alle', new_string: 'Herrn Loesung' } });
   assert.match(hook(input).stdout, /Loesung -> Lösung/);
   assert.equal(hook(input, ['--ignore', 'Loesung']).stdout, '');

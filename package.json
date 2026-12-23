@@ -1,14 +1,14 @@
 {
   "name": "keepaccents",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds words that AI assistants wrote without their accents (fur or fuer for für, configuracion for configuración) and accents that an edit removed. CLI, pre-commit check and Claude Code hook.",
   "type": "module",
   "bin": {
-    "keepaccents": "bin/keepaccents.js"
+    "keepaccents": "cli/keepaccents.js"
   },
   "exports": "./src/index.js",
   "files": [
-    "bin",
+    "cli",
     "src",
     "data",
     "hooks",
